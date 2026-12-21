@@ -1,4 +1,4 @@
- Peter Tanzilli | IT & Cybersecurity Portfolio
+# Peter Tanzilli | IT & Cybersecurity Portfolio
 
 ## About Me
 
